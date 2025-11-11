@@ -1,0 +1,97 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;        /* quita los margenes */
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;       /* Defino la fuente en la que quiero el texto*/
+  line-height: 1.5;     /* interlineado */
+  color: #222;          /* color del texto */
+  background: #fff;     /* color del fondo*/
+}
+
+.container {
+  max-width: 940px;     /* maximo ancho*/
+  margin: 0 auto;       /* margen automatico a 0 */
+  padding: 0 16px;      /* hueco dentro del borde*/
+}
+
+header {
+  background: #f5f5f5;      /* fondo del header */
+  border-bottom: 1px solid #ddd;        /*  linea gris que separa el header del cuerpo*/
+  padding: 12px 0;      /* "lo que ocupa el header" */   
+}
+header h1 {     
+  margin: 0 0 8px;      
+  font-size: 1.4rem;        /* tamaño de fuente*/
+}
+nav {           /* barra de navegacion*/
+  display: flex;    /* nav pasa ser un contenedor flex y se alinean por defecto*/
+  flex-wrap: wrap;      
+  gap: 10px;        /* separa los botones de navegacion con espacio */
+}
+nav a {         /* dentro del body y el header, en el "a href" */ 
+  text-decoration: none;        /* quita el subrayado de link */
+  color: #333;          /* color de texto gris */
+  padding: 4px 8px;         /* alto y ancho de espacio dentro de la caja por asi decirlo */
+}
+
+nav a:hover {
+  background: #eaeaea;      /* con esto animo al pasar con el raton por encima*/
+}
+
+section {
+  padding: 24px 0;      /* 24 arriba y abajo y 0 en los lados */
+  border-bottom: 1px solid #eee;        /* añade una linea pequeña y fina en cada seccion */
+}
+section h2 {        /* dentro de section en los h2 */
+  margin-top: 0;        /* sin margen */
+  font-size: 1.25rem;       /* tamaño de fuente */
+}
+
+.nota {     /* nota */
+  color: #555;      
+  background: #f7f7f7;
+  border: 1px solid #eee;
+  padding: 8px 10px;
+}
+
+ul, ol { padding-left: 18px; }          /* en las listas 18 de margen "dentro" en la izquierda */
+
+img {       /* en las imagenes */
+  max-width: 100%;      /* ancho maximo */ 
+  height: auto;        
+}
+
+.gallery {      
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 8px;
+}
+.gallery figure {       /*d dentro de la class gallery hay un figure */
+  flex: 1 1 280px;
+  margin: 0;
+}
+.gallery figcaption {       /* el texto de debajo de la imagen */
+  font-size: 0.9rem;
+  color: #555;
+  margin-top: 6px;
+}
+
+.ficha {        /* la lclase ficha */
+  margin-top: 16px;
+  background: #f7f7f7;
+  border: 1px solid #eee;
+  padding: 12px;
+  border-radius: 6px;
+}
+
+.ficha h3 { margin: 0 0 8px; }          /* el h3 dentro de ficha */
+
+footer {        /* pie de la pagina*/ 
+  background: #f5f5f5;
+  border-top: 1px solid #ddd;
+  text-align: center;       /* Centra el texto*/
+  padding: 16px 0;
+  color: #555;
+  font-size: 0.95rem;
+}
